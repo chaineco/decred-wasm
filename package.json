@@ -1,5 +1,5 @@
 {
-  "name": "@chaineco/decred-wasm",
+  "name": "decred-wasm",
   "version": "1.0.0",
   "type": "module",
   "main": "dist/index.js",
@@ -17,5 +17,25 @@
   "devDependencies": {
     "@types/node": "^24.10.1",
     "typescript": "^5.0.0"
-  }
+  },
+  "description": "Wasm library for Decred",
+  "directories": {
+    "test": "test"
+  },
+  "dependencies": {
+    "undici-types": "^7.16.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chaineco/decred-wasm.git"
+  },
+  "keywords": [
+    "dcr-wasm"
+  ],
+  "author": "thanhnp",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/chaineco/decred-wasm/issues"
+  },
+  "homepage": "https://github.com/chaineco/decred-wasm#readme"
 }
