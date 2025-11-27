@@ -1,0 +1,8 @@
+node_modules/
+dist/
+src/wasm/*.wasm
+src/wasm/wasm_exec.js
+.DS_Store
+.vscode/
+.idea/
+*.log
